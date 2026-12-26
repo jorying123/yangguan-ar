@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128" width="512" height="512" role="img" aria-label="仰观 · 八角藻井与旋花">
+  <defs>
+    <linearGradient id="ink" x2=".8" y2="1">
+      <stop stop-color="#123d50"/><stop offset="1" stop-color="#051c31"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".25" y2="1">
+      <stop stop-color="#fff0b4"/><stop offset="1" stop-color="#eca64e"/>
+    </linearGradient>
+    <linearGradient id="jade" x2=".2" y2="1">
+      <stop stop-color="#65e1c1"/><stop offset="1" stop-color="#00898b"/>
+    </linearGradient>
+    <path id="lotus" fill="url(#gold)" d="M64 15C60 21 53 17 51 28C49 37 56 41 64 56C72 41 79 37 77 28C75 17 68 21 64 15Z"/>
+    <path id="leaf" fill="url(#jade)" stroke="#08283d" stroke-width="2.6" d="M64 26C62 30 51 30 52 40Q52 48 64 61Q76 48 76 40C77 30 66 30 64 26Z"/>
+    <g id="pair">
+      <use xlink:href="#lotus"/>
+      <use xlink:href="#lotus" transform="rotate(45 64 64)"/>
+    </g>
+    <g id="pair2">
+      <use xlink:href="#leaf"/>
+      <use xlink:href="#leaf" transform="rotate(45 64 64)"/>
+    </g>
+  </defs>
+  <rect width="128" height="128" rx="27" fill="url(#ink)"/>
+  <path fill="none" stroke="url(#gold)" stroke-width="4.6" stroke-linejoin="round" d="M42 10H86L118 42V86L86 118H42L10 86V42Z"/>
+  <path fill="url(#gold)" d="M16 11L21 16L16 21L11 16Z M112 11L117 16L112 21L107 16Z M16 107L21 112L16 117L11 112Z M112 107L117 112L112 117L107 112Z"/>
+  <use xlink:href="#pair"/>
+  <use xlink:href="#pair" transform="rotate(90 64 64)"/>
+  <use xlink:href="#pair" transform="rotate(180 64 64)"/>
+  <use xlink:href="#pair" transform="rotate(270 64 64)"/>
+  <g transform="rotate(22.5 64 64)">
+    <use xlink:href="#pair2"/>
+    <use xlink:href="#pair2" transform="rotate(90 64 64)"/>
+    <use xlink:href="#pair2" transform="rotate(180 64 64)"/>
+    <use xlink:href="#pair2" transform="rotate(270 64 64)"/>
+  </g>
+  <circle cx="64" cy="64" r="17" fill="#09293c"/>
+  <circle cx="64" cy="64" r="12.7" fill="#b74325" stroke="url(#gold)" stroke-width="3.8"/>
+  <circle cx="64" cy="64" r="6.3" fill="#ffecaa"/>
+</svg>
